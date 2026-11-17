@@ -1,7 +1,7 @@
 ---
 date: 2019-07-01
 show_subscribe: true
-title: Decisive Summary
+title: Decisive
 priority: 3
 tags: [summary, book, decisionmaking]
 ---
