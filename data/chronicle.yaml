@@ -1,0 +1,13 @@
+# Weekly chronicle entries for https://grin.io/chronicle/
+#
+# To add a week's tweet, append an item under "entries:" below (order doesn't
+# matter; the page sorts by date, newest first):
+#
+# entries:
+#   - date: 2026-12-11          # the Friday of that week, YYYY-MM-DD
+#     text: |-                  # the tweet text, exactly as posted
+#       This week I asked my AI assistants about ...
+#     url: https://x.com/grin_io/status/1234567890   # optional; link to the tweet
+#
+# While "entries" is empty the page shows a "first one lands Friday" note.
+entries: []
