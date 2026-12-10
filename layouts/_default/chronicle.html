@@ -11,8 +11,12 @@
   {{ range . }}
   <li>
     <div class="date">Week of {{ (time.AsTime .date).Format "January 2, 2006" }}</div>
-    <blockquote style="white-space: pre-line">{{ .text }}</blockquote>
-    {{ with .url }}<a href="{{ . }}">View on X</a>{{ end }}
+    {{ $posts := .thread | default slice }}
+    {{ with .text }}{{ $posts = $posts | append . }}{{ end }}
+    {{ range $posts }}
+    <blockquote class="chronicle-post" style="white-space: pre-line">{{ . }}</blockquote>
+    {{ end }}
+    {{ with .url }}<a href="{{ . }}">{{ if gt (len $posts) 1 }}View thread on X{{ else }}View on X{{ end }}</a>{{ end }}
   </li>
   {{ end }}
 </ul>
